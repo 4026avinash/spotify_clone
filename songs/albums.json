@@ -1,0 +1,85 @@
+[
+  {
+    "folder": "Emotional",
+    "title": "Emotional",
+    "description": "Heart-touching songs with deep emotions, meaningful lyrics, and soulful melodies that express love, longing, memories, and life's most heartfelt moments.",
+    "songs": [
+      "Kun Faaya Kun Rockstar.mp3",
+      "Tum Hi Ho Aashiqui2.mp3",
+      "Agar Tum Saath Ho Tamasha 128 Kbps.mp3",
+      "Bairan - Bairan (128 kbps).mp3",
+      "Majboor_Sheheryar_Rehan_x_Zoha_Waseem_Music_Video.mp3",
+      "Paro Nej 128 Kbps.mp3"
+    ]
+  },
+  {
+    "folder": "Bright_(mood)",
+    "title": "Bright Mood",
+    "description": "Feel-good, cheerful, and energetic songs.",
+    "songs": [
+      "Pretty Little Baby.mp3",
+      "Bol Do Na Zara Azhar 128 Kbps.mp3",
+      "Ishq Risk(KoshalWorld.Com).mp3",
+      "Tareefan Sonu Thukral 128 Kbps.mp3"
+    ]
+  },
+  {
+    "folder": "Chill_(mood)",
+    "title": "Chill Mood",
+    "description": "Relaxing songs to help you unwind and stay calm.",
+    "songs": [
+      "Finding her.mp3",
+      "O Rangrez.mp3",
+      "Sansoon Ki Mala.mp3",
+      "Dhun Saiyaara 320 Kbps.mp3",
+      "Heat Waves (PenduJatt.Com.Se).mp3",
+      "Maand - SouthMelody.mp3",
+      "Sitaare Ikkis 128 Kbps.mp3",
+      "Until_I_Found_You.mp3"
+    ]
+  },
+  {
+    "folder": "Funky_(mood)",
+    "title": "Funky Mood",
+    "description": "Groovy beats and upbeat tracks to keep you moving.",
+    "songs": [
+      "Barbaad Saiyaara 128 Kbps.mp3",
+      "Jhol.mp3"
+    ]
+  },
+  {
+    "folder": "Love_(mood)",
+    "title": "Love Mood",
+    "description": "Romantic songs filled with love and heartfelt emotions.",
+    "songs": [
+      "Aashiq Tera.mp3",
+      "Die with a smile.mp3",
+      "Jugraafiya.mp3",
+      "Meherbaan.mp3",
+      "Perfect Ed Sheeran.mp3",
+      "Raanjhan.mp3",
+      "Sahiba Priya Saraiya.mp3",
+      "Chale Aana De De Pyaar De 128 Kbps.mp3",
+      "Kaise Hua Kabir Singh 128 Kbps.mp3",
+      "Raabta Agent Vinod 128 Kbps.mp3",
+      "Shayad Love Aaj Kal 128 Kbps.mp3",
+      "Tera Zikr Darshan Raval 128 Kbps.mp3",
+      "Tere Hawaale Laal Singh Chaddha 128 Kbps.mp3",
+      "Tu Hi Hai Aashiqui Duet Dishkiyaoon 128 Kbps.mp3",
+      "Tum Hi Ho Aashiqui 2 128 Kbps.mp3",
+      "Tum Jo Aaye Once Upon A Time In Mumbaai 128 Kbps.mp3",
+      "Tum Se Hi Jab We Met 128 Kbps.mp3"
+    ]
+  },
+  {
+    "folder": "Soulful",
+    "title": "Soulful",
+    "description": "Emotionally rich songs with heartfelt lyrics, soothing melodies, and expressive vocals that deeply resonate with the listener.",
+    "songs": [
+      "Khat Navjot Ahuja.mp3",
+      "Abhi Na Jao Chhod Kar Hum Dono 128 Kbps.mp3",
+      "Itna Na Mujhse Tu Pyar Badha Chhaya 128 Kbps.mp3",
+      "Nadaan Parindey Rockstar 128 Kbps.mp3"
+    ]
+  }
+]
